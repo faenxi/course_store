@@ -1,0 +1,5 @@
+admin:admin123:admin
+seller:seller123:seller
+manager:manager123:manager
+user:user123:user
+user_love:cat:user
